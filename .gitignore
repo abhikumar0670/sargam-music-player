@@ -1,41 +1,87 @@
-# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
-
-# dependencies
+# ─── Dependencies ───
 node_modules/
+.pnp/
+.pnp.js
 
-# Expo
+# ─── Expo ───
 .expo/
 dist/
 web-build/
 expo-env.d.ts
+*.expo-shared/
 
-# Native
+# ─── Native Build Outputs ───
 .kotlin/
 *.orig.*
+ios/
+android/
+android/app/build/
+ios/build/
+ios/Pods/
+
+# ─── Signing & Certificates ───
 *.jks
+*.keystore
 *.p8
 *.p12
 *.key
 *.mobileprovision
+*.pem
 
-# Metro
+# ─── Environment Variables ───
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env*.local
+
+# ─── Metro ───
 .metro-health-check*
 
-# debug
+# ─── Debug Logs ───
 npm-debug.*
 yarn-debug.*
 yarn-error.*
+*.log
 
-# macOS
-.DS_Store
-*.pem
-
-# local env files
-.env*.local
-
-# typescript
+# ─── TypeScript ───
 *.tsbuildinfo
 
-# generated native folders
-/ios
-/android
+# ─── macOS ───
+.DS_Store
+*.swp
+*.swo
+.AppleDouble
+.LSOverride
+._*
+
+# ─── Windows ───
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+*.lnk
+
+# ─── Linux ───
+*~
+
+# ─── IDE / Editor ───
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# ─── Testing ───
+coverage/
+.jest/
+
+# ─── Misc ───
+*.orig
+*.bak
+*.tmp
+com.facebook.react.fabric.mounting.SurfaceMountingManager
